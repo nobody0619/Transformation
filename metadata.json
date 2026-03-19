@@ -1,0 +1,5 @@
+{
+  "name": "Geometric Transformations Explorer",
+  "description": "An interactive tool for students to learn Translation, Reflection, and Rotation by dragging and manipulating shapes on a coordinate plane.",
+  "requestFramePermissions": []
+}
